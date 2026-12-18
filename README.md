@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hey all, I'm Nairobi913 🏔️
 
-<!--
-**Nairobi913/Nairobi913** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student. Open source believer.
 
-Here are some ideas to get you started:
+I'm a computer science student. Ship small, ship often. Writing from Rabat, Morocco.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## A few things about me
+
+- 📍 Based in Rabat, Morocco
+- 🌱 Learning Italian and Mandarin
+- 🔭 Currently building my dotfiles
+
+## When I'm not coding
+
+- Never far from synths
+- A firm believer in good documentation
+
+## Random fact
+
+- ⚡ I still keep a TODO.txt.
+
+## Right now
+
+- 🧪 Exploring side projects
+- 🔨 Building my dotfiles
+
+## Things I'm into
+
+- Python
+- clean code
+- testing
+
+_Thanks for reading — feel free to look around._
